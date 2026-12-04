@@ -2,9 +2,9 @@ New Fossil Articles Found!
 
 Total: 1
 
-- Genomic insights into the evolutionary history and diversification of water voles (Arvicola spp.)
-  Source: bioRxiv
-  Authors: Deron, A.; Lindahl, A.; Bujalska, B.; Mahmoudi, A.; Krystufek, B.; Nappi, A.; Bukhnikashvili, A.; Barbosa, S.; Flas, D.; Knul, M.; Milchev, B.; Frafjord, K.; Belmaker, M.; Decher, J.; Kalthoff, D. C.; Stewart, J.; Wojcik, J. M.; Desclaux, E.; Berto, C.; Nadachowski, A.; Dalen, L.; Baca, M.
-  DOI: 10.64898/2026.11.25.769000
-  Species: Unknown
+- New records of Hamamelidaceae leaves and a seed from the Miocene of South China, with comments on plant-biotic interactions and paleogeography.
+  Source: PubMed
+  Authors: Song H, Maslova N, Zdravchev N, Kodrul T, Sokolova A, Blagoveshchenskaya E, Liu XY, Quan C, Jin JH, Wu XK
+  DOI: 10.1002/ajb2.70293
+  Species: Meliolinites guipingensis
 --------------------
