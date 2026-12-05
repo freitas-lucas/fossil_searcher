@@ -2,9 +2,9 @@ New Fossil Articles Found!
 
 Total: 1
 
-- New records of Hamamelidaceae leaves and a seed from the Miocene of South China, with comments on plant-biotic interactions and paleogeography.
+- A new species of Tarbosaurus (Theropoda: Tyrannosauridae) and an Asian clade of tyrannosaurids.
   Source: PubMed
-  Authors: Song H, Maslova N, Zdravchev N, Kodrul T, Sokolova A, Blagoveshchenskaya E, Liu XY, Quan C, Jin JH, Wu XK
-  DOI: 10.1002/ajb2.70293
-  Species: Meliolinites guipingensis
+  Authors: Raun GS, Powers MJ, Zorigt B, Currie PJ
+  DOI: 10.1002/ar.70412
+  Species: Tarbosaurus khaan
 --------------------
